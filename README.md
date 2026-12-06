@@ -32,7 +32,7 @@ I helped build a SOC from the ground up, and today I write, test and tune detect
 | Area | Tools and skills |
 |---|---|
 | Detection engineering | Sigma, KQL, SPL, AQL, S1QL, MITRE ATT&CK mapping |
-| SIEM and EDR | QRadar, SentinelOne, Splunk (learning) |
+| SIEM and EDR | QRadar, SentinelOne, Splunk |
 | Cloud and identity | Azure, Entra ID, multi-cloud attack paths |
 | Purple teaming | Attack simulation, detection validation, false positive tuning |
 | Automation | Python, security tooling, API integrations |
