@@ -15,7 +15,9 @@ class DetectionEngineer:
         return "learn the attack, then write the detection"
 
     def weekend(self, weather):
-        return "on the rock" if weather == "dry" else "in the lab"
+        if weather == "dry":
+            return "on the rock"
+        return "tension board, campus board, then the lab"
 
     def false_positives(self):
         return 0  # still working on it
