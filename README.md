@@ -2,9 +2,26 @@
 
 **Climber first, detection engineer and purple teamer second.**
 
-7+ years in enterprise SOC. I helped build a SOC from the ground up, and today I write, test and tune detections across SIEM and EDR.
+```python
+class DetectionEngineer:
+    name = "Dawid Herman"
+    motto = "Who dares wins"
+    experience = "7+ years in enterprise SOC"
+    day_job = ["detection engineering", "purple teaming"]
+    passion = "climbing"
+    max_grade = "8B"
 
-My rule is simple: **learn the attack, then write the detection.** I run attacks in labs and certification ranges, then turn them into rules I can test and share.
+    def approach(self):
+        return "learn the attack, then write the detection"
+
+    def weekend(self, weather):
+        return "on the rock" if weather == "dry" else "in the lab"
+
+    def false_positives(self):
+        return 0  # still working on it
+```
+
+I helped build a SOC from the ground up, and today I write, test and tune detections across SIEM and EDR. I run attacks in labs and certification ranges, then turn them into rules I can test and share.
 
 ---
 
